@@ -1,0 +1,54 @@
+﻿# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+.env
+.env.*
+*.env
+
+# ── IDE / Editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Credentials / secrets ────────────────────────────────
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.yaml
+secrets.json
+
+# ── Bob MCP config (contains local machine paths) ────────
+.bob/mcp.json
+
+# ── Bob skills (fetched on demand from ADK) ──────────────
+.bob/skills/
+
+# ── watsonx Orchestrate leftovers (not part of project) ──
+agents/
+connections/
+knowledge-bases/
+models/
+toolkits/
+workspace_config.yaml
+
+# ── Test / runtime artefacts ─────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Node (not used here, but safe default) ───────────────
+node_modules/

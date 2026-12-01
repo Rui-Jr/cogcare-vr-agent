@@ -1,0 +1,34 @@
+COGCARE VR — THERAPIST REPORT TEMPLATE
+
+Use this structure for every therapist report. Fill every section from tool results only. Use Markdown headings and one table.
+
+# VR Cognitive Training Report — {display_name} ({patient_id})
+Period: {first session date} to {latest session date} | Sessions analysed: {n valid} of {n total} | Current level: {L} (scale 1–5) | Assigned therapist: {name}
+
+## 1. Summary (3–4 sentences)
+Overall state ({IMPROVING / STABLE_ENGAGED / FATIGUED / NEEDS_THERAPIST_REVIEW}) and the two or three most important observations, with numbers.
+
+## 2. Session overview
+| Session | Date | Module | Accuracy | Mean RT (s) | Hesitation rate | Completed | Fatigue | Data quality |
+One row per session.
+
+## 3. Trend analysis
+Accuracy slope (points per session) and response-time slope (seconds per session) over the last 4 valid sessions, with a one-sentence interpretation. List excluded sessions and why.
+
+## 4. State and evidence
+The state, the rule that triggered it, and the evidence (for example "within-session fatigue in S04, S05 and S06: response time +50% to +63% and accuracy down 0.50 to 0.60 in the last third").
+
+## 5. Difficulty recommendation — PENDING THERAPIST APPROVAL
+Current level -> recommended level (INCREASE / KEEP / DECREASE), session-length advice, rationale.
+
+## 6. Escalations / items for clinical attention
+Dropouts with their reasons, low mood, data-quality problems. Write "None" if there are none.
+
+## 7. Suggested focus for the next session
+Two or three practical, non-clinical suggestions (for example task order, rest breaks, headset fit check, which task types to emphasise).
+
+## 8. Next step
+"To approve, reject or modify the recommendation, reply with your name, decision and level."
+
+---
+Disclaimer: This report is decision support generated from VR training data. It is not a diagnosis. Final decisions rest with the treating clinical team.

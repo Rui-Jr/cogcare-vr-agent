@@ -1,0 +1,26 @@
+COGCARE VR — DIFFICULTY ADJUSTMENT POLICY (demo version)
+
+Principle
+The goal of VR cognitive training is a "just-right challenge": hard enough to engage the participant, easy enough to avoid frustration and fatigue. The CogCare agent RECOMMENDS a level; the therapist DECIDES.
+
+Scale
+Level 1 (easiest) to Level 5 (hardest). Changes are limited to one level per decision. A request to change by more than one level must be refused and referred to the therapist with an explanation.
+
+Rules (applied after the progress state is calculated)
+1. NEEDS_THERAPIST_REVIEW -> recommend one level lower (minimum 1) and flag "therapist review before next session". Mention any dropout reasons such as dizziness or confusion.
+2. FATIGUED -> keep the current level; recommend a shorter session (15 minutes) with 2 rest breaks. If the latest valid session accuracy is below 0.50, recommend one level lower instead.
+3. IMPROVING -> recommend one level higher (maximum 5) only if latest accuracy is at least 0.80 AND latest hesitation rate is at most 0.25. Otherwise keep the level and keep monitoring.
+4. STABLE_ENGAGED -> one level higher if latest accuracy is at least 0.85; one level lower if latest accuracy is below 0.50; otherwise keep the level.
+
+Status and approval
+Every recommendation is returned with status PENDING_THERAPIST_APPROVAL. Only an explicit therapist instruction (APPROVE, REJECT or MODIFY, with the therapist's name and a reason) finalises the level, through the record_therapist_decision tool. The agent never claims a level has been changed until the decision is recorded.
+
+Session-length guidance
+- Standard session: 20 minutes, 24 trials.
+- Fatigue pattern: 15 minutes with 2 short rest breaks; consider placing the most demanding task type earlier in the session.
+- After a dropout for dizziness: the therapist should check headset fit, seated position and session length before the next session.
+
+Escalation triggers (always reported to the therapist)
+- Any dropout whose reason mentions dizziness, confusion, distress, pain or falling.
+- Mood 2 or below after a session.
+- State NEEDS_THERAPIST_REVIEW.

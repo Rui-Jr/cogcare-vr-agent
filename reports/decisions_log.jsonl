@@ -1,0 +1,3 @@
+{"decision_id": "DEC-8B7AAFDE", "timestamp": "2026-12-01T22:28:58", "patient_id": "P001", "decision": "APPROVE", "therapist": "Dr. Test", "previous_level": 2, "approved_level": 3, "reason": "test"}
+{"decision_id": "DEC-058A6FAB", "timestamp": "2026-12-01T22:59:05", "patient_id": "P001", "decision": "APPROVE", "therapist": "Dr. Hind", "previous_level": 2, "approved_level": 3, "reason": "Consistent improvement; approving level increase."}
+{"decision_id": "DEC-C802758F", "timestamp": "2026-12-01T23:15:23", "patient_id": "P001", "decision": "APPROVE", "therapist": "Dr. Hind", "previous_level": 2, "approved_level": 3, "reason": "Accuracy and speed have improved steadily."}

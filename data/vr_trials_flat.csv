@@ -1,0 +1,550 @@
+patient_id,session_id,date,module,difficulty_level,completed,dropout_reason,trial_no,task_type,response_time_ms,hesitation_ms,correct,errors,hints_used,idle_seconds
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,1,Object Recall,4303,2595,True,0,0,0.5
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,2,Route Navigation,4403,3476,True,0,0,0.6
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,3,Shopping List,4361,3926,True,0,0,0.0
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,4,Face-Name Matching,4510,3736,True,0,0,0.9
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,5,Object Recall,4062,4177,True,0,0,0.8
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,6,Route Navigation,4019,2714,False,1,1,0.7
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,7,Shopping List,3985,3331,False,1,1,0.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,8,Face-Name Matching,4157,3618,True,0,0,2.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,9,Object Recall,4204,2876,True,0,0,0.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,10,Route Navigation,4410,3864,False,1,0,2.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,11,Shopping List,4217,3320,False,1,0,0.9
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,12,Face-Name Matching,4100,3003,True,0,0,2.3
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,13,Object Recall,4401,3585,False,1,1,1.8
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,14,Route Navigation,4068,3195,True,0,0,2.5
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,15,Shopping List,4396,3496,True,0,0,1.7
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,16,Face-Name Matching,4535,3869,False,1,0,2.0
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,17,Object Recall,4232,2662,False,2,1,0.8
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,18,Route Navigation,4406,3222,True,0,0,2.3
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,19,Shopping List,4271,3000,True,0,0,0.6
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,20,Face-Name Matching,4342,2996,False,2,1,2.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,21,Object Recall,4230,2922,False,1,1,1.2
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,22,Route Navigation,4475,4013,True,0,0,0.4
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,23,Shopping List,4066,3706,False,2,0,1.0
+P001,P001-S01,2026-10-04,Virtual Supermarket,2,True,,24,Face-Name Matching,4365,3345,True,0,0,0.6
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,1,Object Recall,4167,3011,True,0,0,0.3
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,2,Route Navigation,4080,3512,False,2,1,0.5
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,3,Shopping List,3919,2492,True,0,0,2.4
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,4,Face-Name Matching,4270,3627,True,0,0,1.5
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,5,Object Recall,3992,2417,True,0,0,0.9
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,6,Route Navigation,4310,3460,False,1,0,0.6
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,7,Shopping List,4043,2368,False,2,1,2.0
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,8,Face-Name Matching,4305,3049,True,0,0,0.3
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,9,Object Recall,4102,3670,True,0,0,0.4
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,10,Route Navigation,4017,3159,True,0,0,2.4
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,11,Shopping List,4274,3382,True,0,0,1.7
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,12,Face-Name Matching,4136,2848,True,0,0,1.7
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,13,Object Recall,3918,3599,False,1,0,0.6
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,14,Route Navigation,3720,2281,True,0,0,1.4
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,15,Shopping List,4056,2260,False,2,1,0.1
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,16,Face-Name Matching,3723,2297,False,1,0,1.3
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,17,Object Recall,3858,2978,False,2,0,1.8
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,18,Route Navigation,4244,3114,True,0,0,0.6
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,19,Shopping List,3982,2860,False,1,0,1.6
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,20,Face-Name Matching,3906,2866,True,0,0,2.2
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,21,Object Recall,3714,3230,False,2,0,0.2
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,22,Route Navigation,4146,3450,True,0,0,0.3
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,23,Shopping List,3802,3054,True,0,0,0.4
+P001,P001-S02,2026-10-07,Old Neighbourhood Walk,2,True,,24,Face-Name Matching,3797,2943,True,0,0,2.2
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,1,Object Recall,3628,3230,True,0,0,0.7
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,2,Route Navigation,3868,2541,True,0,0,1.1
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,3,Shopping List,3970,3244,True,0,0,1.4
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,4,Face-Name Matching,3829,2151,True,0,0,0.7
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,5,Object Recall,3977,2702,False,2,0,1.9
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,6,Route Navigation,3437,2709,True,0,0,1.3
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,7,Shopping List,3908,2154,True,0,0,2.4
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,8,Face-Name Matching,3451,2191,True,0,0,1.5
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,9,Object Recall,3803,2255,False,1,1,0.6
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,10,Route Navigation,3755,2755,False,1,1,1.5
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,11,Shopping List,3713,3165,False,1,1,1.8
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,12,Face-Name Matching,3545,2464,False,2,1,0.7
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,13,Object Recall,3591,2927,False,1,0,1.1
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,14,Route Navigation,3995,3244,True,0,0,0.2
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,15,Shopping List,3530,2294,True,0,0,2.3
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,16,Face-Name Matching,3925,3093,False,1,1,0.4
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,17,Object Recall,3897,2864,True,0,0,1.5
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,18,Route Navigation,3988,2800,True,0,0,0.0
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,19,Shopping List,3887,2339,True,0,0,1.7
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,20,Face-Name Matching,3959,2124,True,0,0,0.3
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,21,Object Recall,3467,2669,True,0,0,0.7
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,22,Route Navigation,3762,2882,False,1,1,1.6
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,23,Shopping List,3560,2585,True,0,0,2.3
+P001,P001-S03,2026-10-11,Home Kitchen,2,True,,24,Face-Name Matching,3904,2069,True,0,0,1.1
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,1,Object Recall,3197,2079,True,0,0,2.2
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,2,Route Navigation,3561,2714,True,0,0,2.2
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,3,Shopping List,3242,2011,True,0,0,0.3
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,4,Face-Name Matching,3552,2741,True,0,0,1.0
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,5,Object Recall,3465,1902,True,0,0,2.3
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,6,Route Navigation,3598,2847,True,0,0,2.0
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,7,Shopping List,3607,1753,False,2,1,2.0
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,8,Face-Name Matching,3351,2495,False,2,0,0.7
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,9,Object Recall,3556,1849,True,0,0,2.2
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,10,Route Navigation,3595,1980,False,1,1,0.8
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,11,Shopping List,3560,1986,True,0,0,0.1
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,12,Face-Name Matching,3233,2102,True,0,0,2.2
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,13,Object Recall,3653,2045,True,0,0,1.6
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,14,Route Navigation,3345,2853,True,0,0,1.3
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,15,Shopping List,3638,1857,True,0,0,2.4
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,16,Face-Name Matching,3225,2831,True,0,0,0.7
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,17,Object Recall,3186,2224,False,2,1,1.1
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,18,Route Navigation,3663,1857,True,0,0,2.2
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,19,Shopping List,3231,1776,True,0,0,1.1
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,20,Face-Name Matching,3410,2652,True,0,0,1.7
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,21,Object Recall,3639,2572,True,0,0,0.5
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,22,Route Navigation,3362,2816,False,1,1,0.8
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,23,Shopping List,3589,2552,False,1,1,0.8
+P001,P001-S04,2026-10-14,Family Photo Album,2,True,,24,Face-Name Matching,3350,2187,True,0,0,0.7
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,1,Object Recall,3187,2011,True,0,0,2.0
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,2,Route Navigation,3328,2235,False,2,0,0.7
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,3,Shopping List,3181,2119,False,1,0,1.7
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,4,Face-Name Matching,2963,1699,True,0,0,0.1
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,5,Object Recall,2973,1975,True,0,0,2.1
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,6,Route Navigation,2888,1914,True,0,0,1.6
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,7,Shopping List,2948,2196,True,0,0,1.2
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,8,Face-Name Matching,2973,2156,True,0,0,0.0
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,9,Object Recall,3224,2270,False,1,1,0.5
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,10,Route Navigation,3250,2195,True,0,0,1.2
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,11,Shopping List,3128,2417,True,0,0,0.3
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,12,Face-Name Matching,2918,1964,True,0,0,1.3
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,13,Object Recall,3129,1817,True,0,0,1.9
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,14,Route Navigation,3071,2315,True,0,0,2.2
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,15,Shopping List,3063,2406,True,0,0,1.1
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,16,Face-Name Matching,2930,2361,False,1,1,1.9
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,17,Object Recall,3268,1777,True,0,0,1.9
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,18,Route Navigation,3092,1739,True,0,0,1.1
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,19,Shopping List,3205,1734,True,0,0,0.8
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,20,Face-Name Matching,3294,1580,True,0,0,0.4
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,21,Object Recall,3041,1652,True,0,0,0.5
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,22,Route Navigation,3057,1830,True,0,0,1.2
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,23,Shopping List,2882,2332,True,0,0,1.0
+P001,P001-S05,2026-10-18,Virtual Supermarket,2,True,,24,Face-Name Matching,3233,2446,False,1,1,1.0
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,1,Object Recall,2982,1778,True,0,0,1.7
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,2,Route Navigation,2613,1639,True,0,0,2.2
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,3,Shopping List,2657,1496,True,0,0,0.8
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,4,Face-Name Matching,2779,1561,True,0,0,2.2
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,5,Object Recall,2700,2083,True,0,0,1.1
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,6,Route Navigation,2950,1674,True,0,0,1.9
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,7,Shopping List,2599,2084,True,0,0,0.6
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,8,Face-Name Matching,2606,2088,True,0,0,0.1
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,9,Object Recall,2589,1485,True,0,0,2.1
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,10,Route Navigation,2854,1477,True,0,0,1.2
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,11,Shopping List,2627,2080,True,0,0,1.2
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,12,Face-Name Matching,2690,1588,True,0,0,1.5
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,13,Object Recall,3007,1885,True,0,0,1.9
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,14,Route Navigation,2649,1539,True,0,0,1.4
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,15,Shopping List,2992,1764,False,1,1,2.4
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,16,Face-Name Matching,2664,1778,True,0,0,2.1
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,17,Object Recall,2684,1867,True,0,0,0.8
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,18,Route Navigation,2882,1959,True,0,0,2.0
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,19,Shopping List,2829,1309,True,0,0,1.3
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,20,Face-Name Matching,2872,1333,True,0,0,1.6
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,21,Object Recall,2581,1632,True,0,0,1.2
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,22,Route Navigation,2770,1582,False,1,1,0.4
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,23,Shopping List,2654,1718,False,2,1,1.5
+P001,P001-S06,2026-10-21,Old Neighbourhood Walk,2,True,,24,Face-Name Matching,2987,1933,True,0,0,1.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,1,Object Recall,3624,2412,True,0,0,0.9
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,2,Route Navigation,4031,2311,True,0,0,0.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,3,Shopping List,3502,2570,True,0,0,0.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,4,Face-Name Matching,3933,2088,True,0,0,1.9
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,5,Object Recall,3915,2253,False,1,1,2.0
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,6,Route Navigation,3552,1807,True,0,0,1.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,7,Shopping List,3682,2185,True,0,0,1.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,8,Face-Name Matching,3818,2021,True,0,0,1.9
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,9,Object Recall,3697,2312,True,0,0,0.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,10,Route Navigation,3648,1701,True,0,0,0.5
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,11,Shopping List,3568,2137,True,0,0,1.9
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,12,Face-Name Matching,3608,1802,False,1,1,1.8
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,13,Object Recall,4089,2125,True,0,0,0.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,14,Route Navigation,3557,1778,False,1,1,0.4
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,15,Shopping List,3504,2135,True,0,0,0.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,16,Face-Name Matching,4088,2156,True,0,0,1.7
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,17,Object Recall,3572,2486,True,0,0,1.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,18,Route Navigation,4026,2177,True,0,0,1.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,19,Shopping List,3763,1768,True,0,0,0.1
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,20,Face-Name Matching,4068,2076,False,1,1,1.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,21,Object Recall,3846,2295,True,0,0,0.4
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,22,Route Navigation,3989,2571,True,0,0,0.2
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,23,Shopping List,3646,2160,True,0,0,1.0
+P002,P002-S01,2026-10-04,Virtual Supermarket,3,True,,24,Face-Name Matching,3858,2224,False,2,1,1.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,1,Object Recall,3769,2198,True,0,0,0.7
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,2,Route Navigation,3636,2317,True,0,0,1.8
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,3,Shopping List,3772,2296,True,0,0,2.3
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,4,Face-Name Matching,3974,2231,True,0,0,1.7
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,5,Object Recall,4063,2021,True,0,0,1.4
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,6,Route Navigation,3889,2528,False,1,0,0.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,7,Shopping List,3977,2199,True,0,0,2.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,8,Face-Name Matching,4056,2036,True,0,0,1.2
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,9,Object Recall,3680,1997,True,0,0,0.7
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,10,Route Navigation,3824,2034,True,0,0,1.5
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,11,Shopping List,4036,2346,True,0,0,1.5
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,12,Face-Name Matching,3511,1815,True,0,0,1.7
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,13,Object Recall,4019,2191,True,0,0,0.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,14,Route Navigation,3960,2437,True,0,0,1.4
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,15,Shopping List,3959,1758,False,2,1,1.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,16,Face-Name Matching,3665,2621,False,1,1,2.0
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,17,Object Recall,4085,2068,True,0,0,1.0
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,18,Route Navigation,3691,1684,True,0,0,0.4
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,19,Shopping List,3746,2095,True,0,0,1.7
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,20,Face-Name Matching,3739,2373,True,0,0,0.1
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,21,Object Recall,3549,1840,True,0,0,0.3
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,22,Route Navigation,3965,2483,False,1,1,2.2
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,23,Shopping List,3776,1631,True,0,0,1.3
+P002,P002-S02,2026-10-07,Old Neighbourhood Walk,3,True,,24,Face-Name Matching,3874,2098,True,0,0,1.1
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,1,Object Recall,3826,1738,True,0,0,2.1
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,2,Route Navigation,3848,2382,True,0,0,1.3
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,3,Shopping List,3710,2509,True,0,0,2.5
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,4,Face-Name Matching,3692,2205,True,0,0,1.0
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,5,Object Recall,4109,2158,True,0,0,2.2
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,6,Route Navigation,4074,1909,False,1,1,2.3
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,7,Shopping List,3854,2494,True,0,0,0.7
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,8,Face-Name Matching,3725,2243,True,0,0,2.5
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,9,Object Recall,3843,1772,True,0,0,1.3
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,10,Route Navigation,3754,2205,True,0,0,1.4
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,11,Shopping List,3822,1958,True,0,0,0.5
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,12,Face-Name Matching,3971,2227,True,0,0,0.6
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,13,Object Recall,4019,1659,False,2,1,1.8
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,14,Route Navigation,4041,2027,False,2,1,2.5
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,15,Shopping List,3847,1652,True,0,0,1.3
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,16,Face-Name Matching,3905,2547,True,0,0,2.2
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,17,Object Recall,3813,2177,True,0,0,1.1
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,18,Route Navigation,3987,2053,True,0,0,1.6
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,19,Shopping List,3637,2117,True,0,0,2.4
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,20,Face-Name Matching,3750,2357,True,0,0,1.6
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,21,Object Recall,4066,2528,False,2,1,2.4
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,22,Route Navigation,3928,2566,True,0,0,1.2
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,23,Shopping List,3875,2276,False,1,1,1.7
+P002,P002-S03,2026-10-11,Home Kitchen,3,True,,24,Face-Name Matching,3719,1857,True,0,0,0.2
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,1,Object Recall,3790,1711,True,0,0,0.9
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,2,Route Navigation,3856,1918,True,0,0,1.0
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,3,Shopping List,4013,1848,True,0,0,0.4
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,4,Face-Name Matching,3968,2070,True,0,0,1.7
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,5,Object Recall,3898,2291,True,0,0,0.6
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,6,Route Navigation,3986,2155,True,0,0,1.7
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,7,Shopping List,4148,2161,True,0,0,0.7
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,8,Face-Name Matching,3929,1731,True,0,0,2.4
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,9,Object Recall,4204,1979,False,1,1,0.6
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,10,Route Navigation,4115,1869,True,0,0,1.0
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,11,Shopping List,4058,1910,True,0,0,1.4
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,12,Face-Name Matching,4332,2741,True,0,0,0.7
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,13,Object Recall,4837,2405,True,0,0,0.7
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,14,Route Navigation,4755,2498,True,0,0,1.9
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,15,Shopping List,4562,2468,True,0,0,1.3
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,16,Face-Name Matching,5461,2144,False,1,1,2.5
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,17,Object Recall,5101,2077,True,0,0,1.6
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,18,Route Navigation,5780,2852,False,2,0,3.0
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,19,Shopping List,6137,2761,False,1,1,1.9
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,20,Face-Name Matching,5847,2145,False,1,1,4.1
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,21,Object Recall,5867,2193,True,0,0,4.0
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,22,Route Navigation,6883,2787,True,0,0,5.4
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,23,Shopping List,6962,2462,True,0,0,5.6
+P002,P002-S04,2026-10-14,Family Photo Album,3,True,,24,Face-Name Matching,6805,3298,False,2,1,6.0
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,1,Object Recall,4081,1703,True,0,0,1.3
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,2,Route Navigation,3871,2444,True,0,0,1.7
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,3,Shopping List,3952,2612,True,0,0,2.4
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,4,Face-Name Matching,3655,1950,True,0,0,0.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,5,Object Recall,4139,2319,True,0,0,2.3
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,6,Route Navigation,3726,1758,True,0,0,2.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,7,Shopping List,4155,2027,True,0,0,1.0
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,8,Face-Name Matching,3675,2752,True,0,0,0.8
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,9,Object Recall,3895,1796,False,2,0,1.0
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,10,Route Navigation,3819,2755,True,0,0,1.7
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,11,Shopping List,4095,2348,True,0,0,1.8
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,12,Face-Name Matching,4545,2424,True,0,0,2.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,13,Object Recall,4576,2779,True,0,0,0.7
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,14,Route Navigation,4848,2007,False,1,0,2.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,15,Shopping List,4602,2619,True,0,0,1.4
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,16,Face-Name Matching,5521,2281,True,0,0,1.5
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,17,Object Recall,5076,2039,True,0,0,3.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,18,Route Navigation,5513,2782,False,2,1,2.9
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,19,Shopping List,5323,3008,True,0,0,2.4
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,20,Face-Name Matching,5619,2777,False,1,1,2.8
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,21,Object Recall,5907,3257,True,0,0,3.5
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,22,Route Navigation,6040,3369,True,0,0,3.1
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,23,Shopping List,6992,2357,False,1,1,4.2
+P002,P002-S05,2026-10-18,Virtual Supermarket,3,True,,24,Face-Name Matching,6469,3160,False,1,0,4.0
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,1,Object Recall,3801,1870,True,0,0,1.1
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,2,Route Navigation,3705,1798,True,0,0,1.1
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,3,Shopping List,3862,2407,True,0,0,1.1
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,4,Face-Name Matching,3774,2432,True,0,0,1.8
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,5,Object Recall,4208,2482,True,0,0,0.8
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,6,Route Navigation,4040,1760,True,0,0,2.5
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,7,Shopping List,4318,2215,False,1,1,1.8
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,8,Face-Name Matching,4403,2759,True,0,0,0.8
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,9,Object Recall,4526,1950,True,0,0,1.6
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,10,Route Navigation,5219,2762,True,0,0,1.4
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,11,Shopping List,5587,2329,False,2,1,2.2
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,12,Face-Name Matching,6129,2174,False,2,1,4.1
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,13,Object Recall,6258,3303,False,1,1,4.8
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,14,Route Navigation,6469,3364,True,0,0,4.3
+P002,P002-S06,2026-10-21,Old Neighbourhood Walk,3,False,Participant asked to stop - said he felt tired,15,Shopping List,7166,2709,True,0,0,4.8
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,1,Object Recall,3382,1853,True,0,0,1.7
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,2,Route Navigation,3744,2368,False,2,0,2.4
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,3,Shopping List,3657,1851,True,0,0,1.4
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,4,Face-Name Matching,3434,2156,True,0,0,0.6
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,5,Object Recall,3374,2345,True,0,0,0.9
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,6,Route Navigation,3751,2074,True,0,0,2.0
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,7,Shopping List,3798,2474,False,2,1,1.7
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,8,Face-Name Matching,3632,2108,True,0,0,1.6
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,9,Object Recall,3711,1528,True,0,0,0.7
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,10,Route Navigation,3751,2421,False,1,0,0.5
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,11,Shopping List,3394,2157,True,0,0,0.2
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,12,Face-Name Matching,3738,2471,True,0,0,0.2
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,13,Object Recall,3617,1876,True,0,0,1.1
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,14,Route Navigation,3402,1811,True,0,0,0.8
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,15,Shopping List,3854,2096,True,0,0,2.2
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,16,Face-Name Matching,3401,2254,True,0,0,0.1
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,17,Object Recall,3358,1943,False,1,1,1.5
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,18,Route Navigation,3550,1715,True,0,0,1.3
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,19,Shopping List,3510,1610,True,0,0,1.7
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,20,Face-Name Matching,3653,2026,True,0,0,0.8
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,21,Object Recall,3439,2484,True,0,0,0.1
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,22,Route Navigation,3429,2445,True,0,0,1.9
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,23,Shopping List,3752,1789,False,1,0,1.2
+P003,P003-S01,2026-10-04,Virtual Supermarket,3,True,,24,Face-Name Matching,3560,1629,False,2,1,0.6
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,1,Object Recall,3277,1779,True,0,0,2.0
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,2,Route Navigation,3617,2273,True,0,0,2.3
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,3,Shopping List,3316,2285,True,0,0,0.6
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,4,Face-Name Matching,3600,1973,True,0,0,1.0
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,5,Object Recall,3442,1793,True,0,0,0.8
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,6,Route Navigation,3361,1960,True,0,0,0.3
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,7,Shopping List,3555,2345,True,0,0,0.9
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,8,Face-Name Matching,3679,2260,False,1,0,0.3
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,9,Object Recall,3411,1631,False,1,1,0.2
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,10,Route Navigation,3806,2074,True,0,0,1.2
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,11,Shopping List,3586,2027,True,0,0,1.7
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,12,Face-Name Matching,3767,2089,True,0,0,2.5
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,13,Object Recall,3449,2409,True,0,0,0.8
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,14,Route Navigation,3515,1919,True,0,0,1.6
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,15,Shopping List,3718,2039,True,0,0,0.9
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,16,Face-Name Matching,3308,1912,False,1,0,0.9
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,17,Object Recall,3429,2091,False,1,1,1.5
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,18,Route Navigation,3484,2028,True,0,0,2.4
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,19,Shopping List,3685,1502,True,0,0,2.3
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,20,Face-Name Matching,3590,1646,False,2,1,1.3
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,21,Object Recall,3809,1901,True,0,0,2.0
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,22,Route Navigation,3741,2420,True,0,0,0.2
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,23,Shopping List,3633,1500,True,0,0,1.8
+P003,P003-S02,2026-10-07,Old Neighbourhood Walk,3,True,,24,Face-Name Matching,3828,1973,True,0,0,1.5
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,1,Object Recall,3647,1641,True,0,0,0.9
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,2,Route Navigation,3869,2198,True,0,0,1.0
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,3,Shopping List,3654,2438,True,0,0,0.8
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,4,Face-Name Matching,3528,2291,False,1,1,1.8
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,5,Object Recall,3857,2497,True,0,0,2.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,6,Route Navigation,3365,2170,True,0,0,1.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,7,Shopping List,3322,1808,True,0,0,2.4
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,8,Face-Name Matching,3508,2266,False,1,0,2.5
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,9,Object Recall,3401,1795,True,0,0,2.0
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,10,Route Navigation,3604,2039,True,0,0,1.8
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,11,Shopping List,3615,2161,True,0,0,2.2
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,12,Face-Name Matching,3667,2097,False,1,0,0.5
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,13,Object Recall,3711,2124,True,0,0,2.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,14,Route Navigation,3727,1543,True,0,0,0.9
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,15,Shopping List,3726,2469,False,2,1,1.9
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,16,Face-Name Matching,3763,1734,True,0,0,0.6
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,17,Object Recall,3868,2284,True,0,0,2.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,18,Route Navigation,3423,2178,True,0,0,1.4
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,19,Shopping List,3565,2269,True,0,0,1.9
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,20,Face-Name Matching,3601,1918,True,0,0,0.4
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,21,Object Recall,3427,2104,True,0,0,2.2
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,22,Route Navigation,3342,1980,False,1,1,2.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,23,Shopping List,3721,2015,True,0,0,0.3
+P003,P003-S03,2026-10-11,Home Kitchen,3,True,,24,Face-Name Matching,3360,1660,False,1,1,0.4
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,1,Object Recall,3665,2268,True,0,0,0.3
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,2,Route Navigation,3457,2306,True,0,0,1.7
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,3,Shopping List,3373,2183,False,1,1,0.0
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,4,Face-Name Matching,3338,1738,True,0,0,2.1
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,5,Object Recall,3607,2204,False,2,1,0.3
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,6,Route Navigation,3458,1783,True,0,0,0.1
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,7,Shopping List,3534,2270,True,0,0,1.1
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,8,Face-Name Matching,3357,2381,True,0,0,1.5
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,9,Object Recall,3303,1995,True,0,0,0.6
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,10,Route Navigation,3375,1909,False,2,1,0.6
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,11,Shopping List,3532,2142,False,1,1,2.4
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,12,Face-Name Matching,3332,2005,True,0,0,1.3
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,13,Object Recall,3859,2033,True,0,0,1.0
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,14,Route Navigation,3562,2114,True,0,0,2.5
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,15,Shopping List,3438,1501,True,0,0,2.0
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,16,Face-Name Matching,3491,2210,True,0,0,1.6
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,17,Object Recall,3735,2212,True,0,0,0.8
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,18,Route Navigation,3318,2025,True,0,0,2.0
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,19,Shopping List,3393,2256,True,0,0,1.2
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,20,Face-Name Matching,3691,2110,True,0,0,2.0
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,21,Object Recall,3329,2253,True,0,0,1.1
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,22,Route Navigation,3461,1528,True,0,0,0.5
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,23,Shopping List,3317,2409,True,0,0,1.3
+P003,P003-S04,2026-10-14,Family Photo Album,3,True,,24,Face-Name Matching,3860,2022,False,1,0,1.9
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,1,Object Recall,,,False,2,1,0.2
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,2,Route Navigation,,,True,0,0,1.4
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,3,Shopping List,3497,1580,True,0,0,1.7
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,4,Face-Name Matching,,,True,0,0,1.1
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,5,Object Recall,,,False,1,1,2.2
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,6,Route Navigation,3515,2498,True,0,0,0.7
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,7,Shopping List,,,True,0,0,0.2
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,8,Face-Name Matching,,,True,0,0,2.0
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,9,Object Recall,3703,2452,True,0,0,0.4
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,10,Route Navigation,,,True,0,0,0.1
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,11,Shopping List,,,True,0,0,0.9
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,12,Face-Name Matching,3532,2067,True,0,0,1.5
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,13,Object Recall,,,True,0,0,0.9
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,14,Route Navigation,,,True,0,0,1.3
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,15,Shopping List,3541,2149,True,0,0,0.6
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,16,Face-Name Matching,,,True,0,0,1.2
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,17,Object Recall,,,True,0,0,0.7
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,18,Route Navigation,3461,1946,True,0,0,2.5
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,19,Shopping List,,,False,1,0,0.3
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,20,Face-Name Matching,,,False,2,1,2.5
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,21,Object Recall,3778,2467,True,0,0,2.5
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,22,Route Navigation,,,False,2,1,0.7
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,23,Shopping List,,,False,2,1,1.6
+P003,P003-S05,2026-10-18,Virtual Supermarket,3,True,,24,Face-Name Matching,3769,2008,True,0,0,0.3
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,1,Object Recall,3733,1534,True,0,0,2.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,2,Route Navigation,3630,1901,True,0,0,1.7
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,3,Shopping List,3461,2318,False,2,1,1.5
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,4,Face-Name Matching,3702,1588,True,0,0,1.3
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,5,Object Recall,3759,2273,True,0,0,1.3
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,6,Route Navigation,3438,1620,False,2,0,0.9
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,7,Shopping List,3800,2335,True,0,0,2.1
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,8,Face-Name Matching,3408,2081,True,0,0,1.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,9,Object Recall,3337,1757,True,0,0,1.3
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,10,Route Navigation,3551,1626,True,0,0,2.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,11,Shopping List,3353,2104,True,0,0,1.8
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,12,Face-Name Matching,3609,2283,True,0,0,1.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,13,Object Recall,3734,1490,False,1,1,1.9
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,14,Route Navigation,3416,1668,True,0,0,1.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,15,Shopping List,3617,1492,True,0,0,2.2
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,16,Face-Name Matching,3575,2088,True,0,0,0.8
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,17,Object Recall,3405,2249,True,0,0,1.0
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,18,Route Navigation,3523,2133,True,0,0,0.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,19,Shopping List,3502,1915,False,1,1,0.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,20,Face-Name Matching,3755,1773,True,0,0,2.5
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,21,Object Recall,3462,1851,False,1,1,1.4
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,22,Route Navigation,3447,1917,True,0,0,0.7
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,23,Shopping List,3406,1556,True,0,0,0.7
+P003,P003-S06,2026-10-21,Old Neighbourhood Walk,3,True,,24,Face-Name Matching,3484,2062,True,0,0,0.6
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,1,Object Recall,4104,2408,True,0,0,0.1
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,2,Route Navigation,4296,3097,True,0,0,1.6
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,3,Shopping List,4279,2647,False,1,1,0.3
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,4,Face-Name Matching,4137,2425,False,1,1,0.1
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,5,Object Recall,3991,2680,True,0,0,0.9
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,6,Route Navigation,4154,2452,True,0,0,1.1
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,7,Shopping List,4334,3022,True,0,0,1.6
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,8,Face-Name Matching,4376,2117,True,0,0,0.2
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,9,Object Recall,4212,3232,True,0,0,1.4
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,10,Route Navigation,4207,2137,False,2,1,1.0
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,11,Shopping List,3983,2000,True,0,0,1.8
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,12,Face-Name Matching,4509,2625,False,1,1,2.2
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,13,Object Recall,4052,3160,True,0,0,0.8
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,14,Route Navigation,4226,2751,False,1,1,0.8
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,15,Shopping List,4525,2642,True,0,0,1.8
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,16,Face-Name Matching,4162,3010,True,0,0,0.9
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,17,Object Recall,4419,3223,True,0,0,1.5
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,18,Route Navigation,4504,2892,True,0,0,1.7
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,19,Shopping List,3974,2566,True,0,0,2.4
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,20,Face-Name Matching,4494,2959,True,0,0,1.4
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,21,Object Recall,4452,2708,True,0,0,0.4
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,22,Route Navigation,4388,2755,False,1,0,2.1
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,23,Shopping List,4122,2694,True,0,0,1.8
+P004,P004-S01,2026-10-04,Virtual Supermarket,2,True,,24,Face-Name Matching,4087,2523,True,0,0,1.0
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,1,Object Recall,4669,3049,False,2,1,1.7
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,2,Route Navigation,4976,3271,True,0,0,2.0
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,3,Shopping List,4522,2976,True,0,0,2.4
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,4,Face-Name Matching,4533,2697,False,1,1,1.8
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,5,Object Recall,4843,2983,True,0,0,1.2
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,6,Route Navigation,4745,3651,True,0,0,1.8
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,7,Shopping List,4540,3110,True,0,0,1.4
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,8,Face-Name Matching,4997,2841,True,0,0,0.9
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,9,Object Recall,4905,2469,True,0,0,0.1
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,10,Route Navigation,5042,2368,False,1,1,0.6
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,11,Shopping List,4684,2553,True,0,0,1.3
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,12,Face-Name Matching,5025,3294,False,1,0,1.5
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,13,Object Recall,4765,2613,False,2,1,0.6
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,14,Route Navigation,4499,2400,True,0,0,0.8
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,15,Shopping List,4679,3271,True,0,0,0.3
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,16,Face-Name Matching,5049,3716,True,0,0,0.4
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,17,Object Recall,4814,3570,True,0,0,1.2
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,18,Route Navigation,4813,3383,False,1,1,0.7
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,19,Shopping List,4368,3403,False,2,1,0.6
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,20,Face-Name Matching,4879,3525,True,0,0,0.1
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,21,Object Recall,5016,2876,True,0,0,2.1
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,22,Route Navigation,5026,2304,True,0,0,2.1
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,23,Shopping List,4916,2529,True,0,0,1.9
+P004,P004-S02,2026-10-07,Old Neighbourhood Walk,2,True,,24,Face-Name Matching,4979,2684,True,0,0,0.1
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,1,Object Recall,5010,3904,False,2,1,1.8
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,2,Route Navigation,4749,3214,True,0,0,0.7
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,3,Shopping List,5293,2963,False,2,1,2.2
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,4,Face-Name Matching,5419,3526,True,0,0,0.2
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,5,Object Recall,5289,2948,True,0,0,0.4
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,6,Route Navigation,5004,3059,False,1,1,0.6
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,7,Shopping List,5359,4294,False,1,1,1.8
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,8,Face-Name Matching,4747,3768,True,0,0,1.7
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,9,Object Recall,4789,2831,True,0,0,0.8
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,10,Route Navigation,5072,3504,True,0,0,2.2
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,11,Shopping List,5317,3169,True,0,0,0.3
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,12,Face-Name Matching,5492,3141,False,2,0,0.5
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,13,Object Recall,4848,2893,False,2,1,0.9
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,14,Route Navigation,5316,4222,True,0,0,1.9
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,15,Shopping List,5398,4069,True,0,0,1.9
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,16,Face-Name Matching,5298,3667,True,0,0,2.0
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,17,Object Recall,5171,3549,True,0,0,0.9
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,18,Route Navigation,5493,2821,True,0,0,2.1
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,19,Shopping List,5481,2978,True,0,0,1.3
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,20,Face-Name Matching,4873,4120,True,0,0,1.1
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,21,Object Recall,5298,3879,False,1,0,2.2
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,22,Route Navigation,5105,2722,False,1,1,1.0
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,23,Shopping List,5202,3602,True,0,0,1.7
+P004,P004-S03,2026-10-11,Home Kitchen,2,True,,24,Face-Name Matching,4991,2663,False,1,0,1.9
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",1,Object Recall,5409,3359,True,0,0,0.3
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",2,Route Navigation,5726,4458,True,0,0,2.4
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",3,Shopping List,5487,4782,False,1,1,0.9
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",4,Face-Name Matching,5763,4323,False,2,0,1.6
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",5,Object Recall,5463,3356,False,2,1,1.3
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",6,Route Navigation,5804,3445,False,1,0,2.4
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",7,Shopping List,5566,4438,False,1,1,0.9
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",8,Face-Name Matching,5357,3921,True,0,0,0.4
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",9,Object Recall,5320,4750,True,0,0,1.9
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",10,Route Navigation,5180,4320,False,2,0,0.6
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",11,Shopping List,5212,4187,False,1,1,1.7
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",12,Face-Name Matching,5933,3489,True,0,0,0.1
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",13,Object Recall,5545,4079,False,1,0,1.3
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",14,Route Navigation,5411,4631,True,0,0,1.8
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",15,Shopping List,5437,4195,True,0,0,1.7
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",16,Face-Name Matching,5439,3603,True,0,0,0.4
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",17,Object Recall,5743,3442,True,0,0,0.8
+P004,P004-S04,2026-10-14,Family Photo Album,2,False,"Felt dizzy, headset removed",18,Route Navigation,5206,4897,True,0,0,2.2
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,1,Object Recall,5663,4222,False,2,1,0.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,2,Route Navigation,5736,5304,True,0,0,0.4
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,3,Shopping List,5964,3504,False,1,1,1.4
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,4,Face-Name Matching,5648,3921,False,1,1,1.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,5,Object Recall,6405,5281,False,1,1,1.8
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,6,Route Navigation,5702,3979,False,2,1,1.5
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,7,Shopping List,6358,3798,True,0,0,1.9
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,8,Face-Name Matching,6215,4632,False,1,0,2.2
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,9,Object Recall,5839,5528,False,1,0,2.3
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,10,Route Navigation,6443,3638,False,1,0,1.7
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,11,Shopping List,6195,4267,True,0,0,0.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,12,Face-Name Matching,5828,4011,True,0,0,1.2
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,13,Object Recall,6142,4068,True,0,0,0.9
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,14,Route Navigation,6367,4423,True,0,0,2.0
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,15,Shopping List,6213,5088,False,1,0,0.9
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,16,Face-Name Matching,5917,4640,True,0,0,0.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,17,Object Recall,5660,3961,False,2,1,1.8
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,18,Route Navigation,5803,3816,True,0,0,0.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,19,Shopping List,6066,3927,False,2,1,2.4
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,20,Face-Name Matching,5844,5092,False,1,1,1.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,21,Object Recall,5990,3753,True,0,0,2.0
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,22,Route Navigation,5682,4995,True,0,0,1.2
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,23,Shopping List,6400,4594,True,0,0,1.6
+P004,P004-S05,2026-10-18,Virtual Supermarket,2,True,,24,Face-Name Matching,5576,3451,True,0,0,2.1
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,1,Object Recall,6856,4415,True,0,0,1.8
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,2,Route Navigation,5989,5114,False,1,0,1.5
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,3,Shopping List,6673,5397,True,0,0,1.2
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,4,Face-Name Matching,6487,3841,False,2,1,0.0
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,5,Object Recall,6530,4525,False,1,0,1.3
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,6,Route Navigation,6705,4922,False,1,0,2.3
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,7,Shopping List,6525,4439,True,0,0,1.5
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,8,Face-Name Matching,6242,4728,False,1,0,0.9
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,9,Object Recall,6402,5265,False,2,0,0.7
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,10,Route Navigation,6841,4030,False,2,0,0.2
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,11,Shopping List,6374,5234,True,0,0,0.1
+P004,P004-S06,2026-10-21,Old Neighbourhood Walk,2,False,Became confused about the task and asked to stop,12,Face-Name Matching,5989,4262,True,0,0,1.2

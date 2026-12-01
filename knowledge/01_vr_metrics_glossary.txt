@@ -1,0 +1,61 @@
+COGCARE VR — METRICS GLOSSARY
+Purpose: explains every number the CogCare agent reports, for therapists (technical meaning) and for families (plain words).
+
+1. Trial
+Technical: one exercise item inside a VR session (for example, remembering where an object was placed, or matching a face to a name). A standard session has 24 trials.
+Plain words: one small task or question in the game.
+Arabic (family wording): تمرين صغير داخل الجلسة
+
+2. Accuracy
+Technical: correct trials divided by trials attempted (0.00 to 1.00).
+Plain words: how many tasks were done correctly.
+Arabic: نسبة الإجابات الصحيحة
+
+3. Response time (seconds)
+Technical: mean time from the start of a trial to the participant's answer, using only trials where the headset recorded the value.
+Plain words: how quickly the person answered. Faster answers over time usually show growing confidence.
+Arabic: سرعة الاستجابة
+
+4. Hesitation and hesitation rate
+Technical: hesitation_ms is the time before the first deliberate movement or choice. Hesitation rate is the share of trials with hesitation above 3 seconds.
+Plain words: how often the person paused for a long time before starting a task.
+Arabic: التردد قبل البدء
+
+5. Completion rate
+Technical: trials attempted divided by planned trials.
+Plain words: how much of the session was finished.
+Arabic: نسبة إكمال الجلسة
+
+6. Dropout
+Technical: the session ended before all planned trials. The dropout reason is recorded by staff.
+Plain words: the session was stopped early.
+Arabic: إيقاف الجلسة قبل نهايتها
+
+7. Within-session fatigue
+Technical: in the last third of a session, response time is at least 25% slower than in the first third AND accuracy is at least 15 points lower. Only judged when data quality is OK.
+Plain words: the person was doing well at the start but got tired toward the end.
+Arabic: التعب في آخر الجلسة
+
+8. Data quality — INSUFFICIENT_DATA
+Technical: fewer than 70% of trials have a recorded response time (for example, a headset battery or tracking problem). Such a session is excluded from trend calculations and listed as excluded.
+Plain words: the headset did not record this session properly, so it was not used.
+Arabic: بيانات الجلسة غير مكتملة
+
+9. Trend (accuracy slope, response-time slope)
+Technical: least-squares linear slope over the last 4 valid sessions. Accuracy slope is in accuracy points per session (0.03 = 3 points per session). Response-time slope is in seconds per session (negative = getting faster).
+Plain words: whether things are getting better, staying the same or getting harder over recent sessions.
+Arabic: اتجاه التقدم
+
+10. Progress state
+- IMPROVING: accuracy rising by at least 3 points per session and responses not getting slower.
+- STABLE_ENGAGED: steady performance, no warning signs.
+- FATIGUED: tiredness inside sessions in at least 2 of the last 3 valid sessions, or the latest session was stopped early.
+- NEEDS_THERAPIST_REVIEW: accuracy falling by at least 3 points per session, or 2 or more early stops in the last 4 sessions. This is a prompt for the therapist to look closer — it is NOT a diagnosis.
+
+11. Difficulty level
+Scale 1 (easiest) to 5 (hardest). The agent recommends at most a one-level change. A therapist must approve every change.
+Arabic: مستوى صعوبة التمارين
+
+12. Mood (1 to 5)
+Self-reported mood after the session using a simple emoji scale (1 = very unhappy, 5 = very happy). A mood of 2 or less is an escalation signal for the therapist.
+Arabic: المزاج بعد الجلسة

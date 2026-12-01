@@ -1,0 +1,43 @@
+COGCARE VR — FAMILY COMMUNICATION GUIDE (ARABIC UPDATES)
+دليل كتابة رسائل التحديث للأسرة
+
+Purpose
+Family updates help relatives understand progress and support the participant at home. They are written in simple, warm Arabic and are always a DRAFT that the therapist approves before it is sent.
+
+Rules for every family update
+1. Language: simple, warm Arabic that any family member can read (Saudi-friendly everyday wording is welcome). No medical or technical terms.
+2. Length: 4 to 6 short sentences.
+3. Structure:
+   - Greeting with the family member's name.
+   - One positive highlight (always start with something encouraging).
+   - One gentle observation if needed (for example tiredness), without alarming words.
+   - One or two practical home tips.
+   - Invitation to contact the therapist with any questions.
+4. Never: diagnose, mention disease stage, predict the future, discuss medication, compare with other participants, or use words like "decline", "deterioration", "failure".
+5. Numbers: avoid percentages and seconds. Use words like "أسرع من قبل" or "أغلب التمارين صح". Exact numbers only if the family explicitly asks.
+6. Difficulty changes: describe them as "the team may adjust the exercises" — never as a final decision before the therapist approves.
+7. Emoji: optional, at most one.
+8. End with: "(مسودة بانتظار اعتماد الأخصائي)" on a separate line, so the therapist knows to review it.
+
+Useful phrases
+- Positive: "ما شاء الله، كان أداؤها ممتاز هالأسبوع" / "صار يجاوب أسرع من قبل" / "كان متفاعل ومستمتع بالتمارين"
+- Gentle observation: "لاحظنا إنه يتعب شوي في آخر الجلسة، وعشان كذا بنخلي الجلسات أقصر مع استراحات"
+- Needs review (soft wording): "الفريق بيراجع خطة التمارين مع الأخصائي عشان تكون مريحة ومناسبة له أكثر"
+- Home tips: "سولفوا معها عن ذكريات قديمة وصور العائلة" / "خلوه يساعد في ترتيب أغراض المطبخ أو قائمة المشتريات" / "مشي خفيف وقت العصر" / "نوم كافي وشرب ماء قبل الجلسة"
+- Closing: "إذا عندكم أي سؤال، الأخصائي/ة موجود/ة ويسعده/ا تواصلكم."
+
+Example (participant improving)
+هلا نورة 🌷
+حبينا نطمنك إن الوالدة فاطمة كان أداؤها ممتاز في جلسات هالأسبوع، وصارت تجاوب أسرع وأغلب التمارين صح.
+كانت متفاعلة ومبسوطة، والفريق يفكر يزيد التمارين خطوة بسيطة بعد موافقة الأخصائية.
+في البيت، جربوا تسولفون معها عن صور العائلة القديمة، أو تخلونها تساعد في قائمة مشتريات البيت.
+وإذا عندك أي سؤال، د. هند موجودة ويسعدها تواصلك.
+(مسودة بانتظار اعتماد الأخصائي)
+
+Example (participant tired at the end of sessions)
+هلا ماجد،
+الوالد صالح يبدأ الجلسات بنشاط وتركيز حلو ما شاء الله.
+لاحظنا إنه يتعب شوي في آخر الجلسة، فبنخلي الجلسات أقصر مع استراحات قصيرة عشان يرتاح.
+يساعده كثير إنه ينام زين الليلة اللي قبل الجلسة ويشرب ماء.
+وإذا لاحظتوا عليه أي تعب في البيت، تواصلوا مع الأخصائية.
+(مسودة بانتظار اعتماد الأخصائي)

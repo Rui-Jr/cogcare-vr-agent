@@ -1,0 +1,66 @@
+[
+  {
+    "patient_id": "P001",
+    "display_name": "Hajjah Fatimah",
+    "age": 72,
+    "sex": "F",
+    "stage_note": "Early-stage cognitive decline (as documented by treating neurologist)",
+    "assigned_therapist": "Dr. Hind (Occupational Therapist)",
+    "family_contact": {
+      "name": "Noura",
+      "relation": "daughter",
+      "language": "Arabic"
+    },
+    "current_difficulty_level": 2,
+    "difficulty_scale": "1 (easiest) to 5 (hardest)",
+    "data_notice": "SYNTHETIC / FICTIONAL record created for the IBM SkillsBuild demo. Not a real person."
+  },
+  {
+    "patient_id": "P002",
+    "display_name": "Uncle Saleh",
+    "age": 78,
+    "sex": "M",
+    "stage_note": "Early-stage cognitive decline (as documented by treating neurologist)",
+    "assigned_therapist": "Dr. Hind (Occupational Therapist)",
+    "family_contact": {
+      "name": "Majed",
+      "relation": "son",
+      "language": "Arabic"
+    },
+    "current_difficulty_level": 3,
+    "difficulty_scale": "1 (easiest) to 5 (hardest)",
+    "data_notice": "SYNTHETIC / FICTIONAL record created for the IBM SkillsBuild demo. Not a real person."
+  },
+  {
+    "patient_id": "P003",
+    "display_name": "Aunt Aminah",
+    "age": 69,
+    "sex": "F",
+    "stage_note": "Early-stage cognitive decline (as documented by treating neurologist)",
+    "assigned_therapist": "Mr. Faisal (Neuropsychology Specialist)",
+    "family_contact": {
+      "name": "Reem",
+      "relation": "granddaughter",
+      "language": "Arabic"
+    },
+    "current_difficulty_level": 3,
+    "difficulty_scale": "1 (easiest) to 5 (hardest)",
+    "data_notice": "SYNTHETIC / FICTIONAL record created for the IBM SkillsBuild demo. Not a real person."
+  },
+  {
+    "patient_id": "P004",
+    "display_name": "Grandpa Abdulrahman",
+    "age": 81,
+    "sex": "M",
+    "stage_note": "Early-stage cognitive decline (as documented by treating neurologist)",
+    "assigned_therapist": "Mr. Faisal (Neuropsychology Specialist)",
+    "family_contact": {
+      "name": "Sarah",
+      "relation": "daughter",
+      "language": "Arabic"
+    },
+    "current_difficulty_level": 2,
+    "difficulty_scale": "1 (easiest) to 5 (hardest)",
+    "data_notice": "SYNTHETIC / FICTIONAL record created for the IBM SkillsBuild demo. Not a real person."
+  }
+]
