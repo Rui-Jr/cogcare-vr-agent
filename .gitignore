@@ -52,3 +52,8 @@ htmlcov/
 
 # ── Node (not used here, but safe default) ───────────────
 node_modules/
+
+# ── Answer-key reference implementation (keep expected_results.md) ──
+answer_key/fallback_cogcare_tools.py
+answer_key/fallback_custom_modes.yaml
+answer_key/reference_rules.py
